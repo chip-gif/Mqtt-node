@@ -1,0 +1,5 @@
+tests:
+  mqtt_node.integration.system:
+    platform_allow: native_sim
+    tags: mqtt_node integration
+    harness: ztest

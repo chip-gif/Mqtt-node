@@ -1,0 +1,6 @@
+
+tests:
+  mqtt_node.unit.shell_commands:
+    platform_allow: native_sim
+    tags: mqtt_node unit shell_commands
+    harness: ztest
